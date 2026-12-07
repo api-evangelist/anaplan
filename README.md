@@ -72,33 +72,18 @@ Anaplan is a cloud-native connected planning platform used by enterprises for fi
 
 Everything profiled for Anaplan is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/anaplan/](https://apis.io/providers/anaplan/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (6)
 
-- [Anaplan Integration API v2.0](https://apis.io/apis/anaplan/anaplan-integration-api-v2-0/) — RESTful bulk and transactional API for importing data, exporting results, running processes, and managing models within Anaplan workspaces.
+- [Anaplan Integration API v2.0](https://apis.io/apis/anaplan/anaplan-integration-api-v20/) — RESTful bulk and transactional API for importing data, exporting results, running processes, and managing models within Anaplan workspaces.
 - [Anaplan Authentication Service API](https://apis.io/apis/anaplan/anaplan-authentication-service-api/) — Manages authentication token creation and refresh for accessing all other Anaplan APIs using username/password or client certificate credentials.
 - [Anaplan Financial Consolidation API](https://apis.io/apis/anaplan/anaplan-financial-consolidation-api/) — Controls workflows, manages security, and supports retrieval, insertion, update, and deletion of financial data and metadata for consolidation use cases.
 - [Anaplan SCIM API](https://apis.io/apis/anaplan/anaplan-scim-api/) — System for Cross-Domain Identity Management API for provisioning and managing user identities across multiple domains within the Anaplan platform.
 - [Anaplan CloudWorks API](https://apis.io/apis/anaplan/anaplan-cloudworks-api/) — Enables creation of custom connections and integrations between Anaplan and external data sources and systems through CloudWorks.
 - [Anaplan Audit API](https://apis.io/apis/anaplan/anaplan-audit-api/) — Tracks and streams audit events and security alerts for integration with Security Information and Event Management (SIEM) services.
-- [Anaplan Application Lifecycle Management API](https://apis.io/apis/anaplan/anaplan-application-lifecycle-management-api/) — Manage the development, testing, and deployment of Anaplan models (revisions, model sync) programmatically.
-- [Anaplan Exception Users API](https://apis.io/apis/anaplan/anaplan-exception-users-api/) — Manage which users have exception user access to workspaces within an Anaplan tenant.
-- [Anaplan Administration API](https://apis.io/apis/anaplan/anaplan-administration-api/) — Manage user details and settings at the administration level, including bulk user import and export endpoints.
-- [Anaplan API](https://apis.io/apis/anaplan/anaplan-api/) — Anaplan API as documented publicly: 129 operations. Contract generated from the documentation by API Evangelist (2026-10-20); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### JSON Schema (6)
-
-The data models the API reads and writes.
-
-- [GetAuditApi1EventsSearchResponse](https://apis.io/schemas/anaplan/anaplan-get-audit-api1-events-search-response/)
-- [GetScim10V2ServiceproviderconfigResponse](https://apis.io/schemas/anaplan/anaplan-get-scim10-v2-serviceproviderconfig-response/)
-- [Get20ModelsResponse](https://apis.io/schemas/anaplan/anaplan-get20-models-response/)
-- [Get20WorkspacesWorkspaceidModelsResponse](https://apis.io/schemas/anaplan/anaplan-get20-workspaces-workspaceid-models-response/)
-- [PostScim10V2UserResponse](https://apis.io/schemas/anaplan/anaplan-post-scim10-v2-user-response/)
-- [Post20IntegrationsIntegrationidScheduleRequest](https://apis.io/schemas/anaplan/anaplan-post20-integrations-integrationid-schedule-request/)
 
 #### JSON-LD (1)
 
@@ -106,17 +91,10 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Anaplan Context](https://apis.io/jsonld/anaplan/anaplan-context/)
 
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [Anaplan API Rules](https://apis.io/rules/anaplan/anaplan-rules/)
-
-#### Security (3)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Anaplan Authentication](https://apis.io/security/anaplan/anaplan-authentication/)
 - [Anaplan Domain Security](https://apis.io/security/anaplan/anaplan-domain-security/)
 - [Anaplan Trust Center](https://apis.io/security/anaplan/anaplan-trust-center/)
 
@@ -144,9 +122,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.anaplan.com)
 - [Documentation](https://help.anaplan.com)
-- [API reference](https://anaplan.docs.apiary.io/)
 - [Pricing](https://www.anaplan.com/platform/)
-- [Support](https://support.anaplan.com/)
 - [Blog](https://www.anaplan.com/blog/)
 - [Security](https://www.anaplan.com/platform/security/)
 - [Compliance](https://trust.anaplan.com/)
@@ -157,42 +133,44 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 57.2** — strong · rubric 0.24.0 · scored 2026-10-20
+**Kin Score 21.4** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 33.6 |
-| Contract governance | 79.1 |
-| Operational transparency | 28.9 |
-| Developer ergonomics | 61.2 |
-| Access clarity | 68.4 |
+| Discoverability | 71.4 |
+| Contract quality | 10.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 14.3 |
+| Access clarity | 26.3 |
 
-**Agent readiness 35.5** — agent-ready
+**Agent readiness 0.6** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
+| Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
-| Auth Clarity | served (partial credit) |
+| MCP Server | — |
+| Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
-| Rate Limit Signal | documented (partial credit) |
+| Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
-| Well Known Catalog | yes |
+| Agent Skills | — |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | served (partial credit) |
+| Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/anaplan/](https://apis.io/providers/anaplan/).
 
