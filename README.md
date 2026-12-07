@@ -122,6 +122,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.anaplan.com)
 - [Documentation](https://help.anaplan.com)
+- [API reference](https://help.anaplan.com)
 - [Pricing](https://www.anaplan.com/platform/)
 - [Blog](https://www.anaplan.com/blog/)
 - [Security](https://www.anaplan.com/platform/security/)
